@@ -1,0 +1,70 @@
+body{
+    margin: 0;
+    background-color: black;
+}
+
+.container{
+    margin-top: 3rem;
+    color: white;
+    display: flex; /*aligne les elements sur la meme ligne*/
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 6rem;
+    flex-wrap: wrap; 
+}
+
+.password-generator{
+    max-width: 90vw;
+    background-color: lightslategray;
+    padding:2rem;
+
+}
+
+#introduction-title{
+    font-family: "Karla", sans-serif;
+    font-size: 40px;
+    font-weight:800;
+}
+
+#end-sentence-introduction{
+    color: #4ADF86;
+}
+
+#introduction{  
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+}
+
+.generate-btn{
+    color: white;
+    background-color:#4ADF86;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 14px;
+    padding-left: 10px;
+    border: 0px;
+    border-radius: 6px;
+    margin-top: 1rem;
+    cursor:pointer;
+
+}
+
+.password-category{
+    margin-top: 40px;
+    gap: 7rem;
+}
+
+.password-el{
+    color: black;
+    width: 100%;
+    max-width: 250px;
+    padding: 15px;
+    background-color: wheat;
+    border-radius: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    word-wrap: break-word;
+}
+
+
